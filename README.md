@@ -1,5 +1,5 @@
-kurkom.sytes.net
-kurkom.sytes.net:4443
+smotrelka.mikata.ru
+213.21.232.14:443
 
 8.8.8.8
 https://dnsbunker.org/dns-query
